@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sapphire</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+</head>
+<body data-page="{% block page_id %}{% endblock %}">
+    <div class="bg-gradient"></div>
+    <div class="bg-shape bg-shape-a"></div>
+    <div class="bg-shape bg-shape-b"></div>
+
+    <header class="topbar">
+        <div class="topbar-shell">
+            <a class="brand" href="/">
+                <span class="brand-mark">SA</span>
+                <span class="brand-stack">
+                    <span class="brand-text">Sapphire</span>
+                    <span class="brand-sub">Premium Storefront</span>
+                </span>
+            </a>
+
+            <div class="top-actions">
+                <nav class="top-nav" aria-label="Primary navigation">
+                    <a class="nav-pill" href="/">Home</a>
+                    <a class="nav-pill" href="/cart/" id="nav-cart">Cart</a>
+                    <a class="nav-pill" href="/orders/" id="nav-orders">Orders</a>
+                    <a class="nav-pill" href="/vendor/" id="nav-vendor">Vendor</a>
+                    <a class="nav-pill" href="/admin/" id="nav-admin">Admin</a>
+                    <a class="nav-pill" href="/auth/" id="nav-auth">Login</a>
+                    <button id="logout-btn" class="ghost-btn nav-pill nav-pill-logout" type="button">Logout</button>
+                </nav>
+                <span id="nav-user-chip" class="nav-user-chip">Guest</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <span id="session-user">Browsing as guest</span>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+    <script src="{% static 'js/main.js' %}" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block page_id %}product{% endblock %}
+
+{% block content %}
+<section id="product-page" data-product-id="{{ product_id }}" class="product-detail-layout pdp-layout">
+    <article id="product-detail" class="card pdp-overview"></article>
+    <article class="card pdp-reviews-card">
+        <div class="pdp-section-title">
+            <h3>Customer Reviews</h3>
+            <span class="subtle">Verified buyers only</span>
+        </div>
+        <div id="review-summary" class="review-summary"></div>
+        <div id="reviews-list" class="reviews"></div>
+        <form id="review-form" class="stack-form pdp-review-form">
+            <label>Rating
+                <select name="rating">
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                </select>
+            </label>
+            <label>Comment <textarea name="comment" rows="3"></textarea></label>
+            <button type="submit">Submit Review</button>
+        </form>
+    </article>
+</section>
+
+<section class="card">
+    <div class="pdp-section-title">
+        <h3>You May Also Like</h3>
+        <a class="inline-link" href="/">Explore all products</a>
+    </div>
+    <div id="related-products" class="related-grid"></div>
+</section>
+{% endblock %}

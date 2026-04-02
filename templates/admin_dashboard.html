@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block page_id %}admin{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h2>Admin Dashboard</h2>
+    <div class="stats-grid">
+        <article class="stat-card"><p>Users</p><strong id="stat-users">0</strong></article>
+        <article class="stat-card"><p>Vendors</p><strong id="stat-vendors">0</strong></article>
+        <article class="stat-card"><p>Customers</p><strong id="stat-customers">0</strong></article>
+        <article class="stat-card"><p>Products</p><strong id="stat-products">0</strong></article>
+        <article class="stat-card"><p>Orders</p><strong id="stat-orders">0</strong></article>
+        <article class="stat-card"><p>Revenue</p><strong id="stat-revenue">$0.00</strong></article>
+    </div>
+</section>
+
+<section class="card">
+    <h3>Manage Users</h3>
+    <div id="admin-users"></div>
+</section>
+
+<section class="card">
+    <h3>Manage Products</h3>
+    <div id="admin-products"></div>
+</section>
+
+<section class="card">
+    <h3>Manage Orders</h3>
+    <div id="admin-orders"></div>
+</section>
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block page_id %}home{% endblock %}
+
+{% block content %}
+<section class="card home-hero">
+    <div class="home-hero-grid">
+        <article class="hero-copy">
+            <p class="eyebrow">Sapphire</p>
+            <h1>Discover statement products from independent sellers</h1>
+            <p>Explore curated drops, compare ratings instantly, and shop in one seamless checkout experience.</p>
+            <div class="hero-copy-actions">
+                <a class="inline-link" href="#product-grid">Start Shopping</a>
+                <a class="inline-link" href="/vendor/">Become a Seller</a>
+            </div>
+        </article>
+        <article class="hero-stats">
+            <div class="stat-chip">
+                <span>Live Products</span>
+                <strong id="stat-products-live">0</strong>
+            </div>
+            <div class="stat-chip">
+                <span>Active Vendors</span>
+                <strong id="stat-vendors-live">0</strong>
+            </div>
+            <div class="stat-chip">
+                <span>Avg Rating</span>
+                <strong id="stat-rating-live">0.0</strong>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="card home-toolbar">
+    <form id="product-search-form" class="search-form home-search-form">
+        <input id="product-search" type="search" placeholder="Search products, categories, or keywords" />
+        <button type="submit">Search</button>
+    </form>
+    <div id="category-pills" class="category-pills"></div>
+    <p id="home-result-count" class="subtle">0 products found</p>
+</section>
+
+<section class="card">
+    <div id="product-grid" class="product-grid home-product-grid"></div>
+</section>
+{% endblock %}

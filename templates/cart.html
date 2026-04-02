@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block page_id %}cart{% endblock %}
+
+{% block content %}
+<section class="card cart-hero">
+    <p class="eyebrow">Checkout Flow</p>
+    <h2>Your Cart</h2>
+    <p class="subtle">Review items, update quantity, and place your order in seconds.</p>
+</section>
+
+<section class="cart-layout">
+    <article class="card">
+        <div class="pdp-section-title">
+            <h2>Bag Items</h2>
+            <span id="cart-item-count" class="subtle">0 items</span>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+    </article>
+
+    <article class="card cart-summary-card">
+        <h2>Order Summary</h2>
+        <div class="summary-lines">
+            <p class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></p>
+            <p class="summary-line"><span>Shipping</span><strong id="cart-shipping">$0.00</strong></p>
+            <p class="summary-line"><span>Savings</span><strong id="cart-savings">$0.00</strong></p>
+            <p class="summary-line total"><span>Total</span><strong id="cart-total">$0.00</strong></p>
+        </div>
+
+        <h3>Checkout</h3>
+        <form id="checkout-form" class="stack-form">
+            <label>Shipping Address
+                <textarea name="shipping_address" rows="5" placeholder="Street, city, zip, country" required></textarea>
+            </label>
+            <button type="submit">Place Order</button>
+        </form>
+    </article>
+</section>
+
+<section class="card">
+    <div class="pdp-section-title">
+        <h3>Recommended Add-ons</h3>
+        <a class="inline-link" href="/">Continue shopping</a>
+    </div>
+    <div id="cart-suggestions" class="related-grid"></div>
+</section>
+{% endblock %}

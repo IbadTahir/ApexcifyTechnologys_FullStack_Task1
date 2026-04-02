@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block page_id %}auth{% endblock %}
+
+{% block content %}
+<section class="auth-layout">
+    <article class="card">
+        <h2>Login</h2>
+        <form id="login-form" class="stack-form">
+            <label>Username <input name="username" required /></label>
+            <label>Password <input type="password" name="password" required /></label>
+            <button type="submit">Login</button>
+        </form>
+    </article>
+
+    <article class="card">
+        <h2>Register</h2>
+        <form id="register-form" class="stack-form">
+            <label>Username <input name="username" required /></label>
+            <label>Email <input type="email" name="email" required /></label>
+            <label>Password <input type="password" name="password" required /></label>
+            <label>Role
+                <select name="role">
+                    <option value="customer">Customer</option>
+                    <option value="vendor">Vendor</option>
+                </select>
+            </label>
+            <label>Business Name (for vendors) <input name="business_name" /></label>
+            <button type="submit">Create Account</button>
+        </form>
+    </article>
+</section>
+{% endblock %}
